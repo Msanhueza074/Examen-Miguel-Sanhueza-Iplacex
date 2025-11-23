@@ -1,0 +1,44 @@
+body {
+    font-family: Arial;
+    text-align: center;
+    background: #f7f7f7;
+}
+
+.botones {
+    margin-top: 40px;
+}
+
+.btn {
+    background: #b347d1;
+    color: white;
+    padding: 20px 40px;
+    text-decoration: none;
+    border-radius: 10px;
+    margin: 10px;
+    display: inline-block;
+    font-size: 20px;
+}
+
+.btn.verde {
+    background: #3bc25a;
+}
+
+.btn.volver {
+    background: #555;
+    padding: 10px 25px;
+    color: white;
+    border-radius: 8px;
+    text-decoration: none;
+    display: inline-block;
+    margin-top: 20px;
+}
+
+.btn.volver:hover {
+    background: #333;
+}
+
+
+input, button {
+    padding: 10px;
+    margin: 10px;
+}
